@@ -979,7 +979,7 @@ MTX44Sub(MTX44* pOut, const MTX44* p1, const MTX44* p2)
 NW_MATH_INLINE MTX44*
 MTX44Mult(MTX44* pOut, const MTX44* p, f32 f)
 {
-    return MTX44Mult(pOut, p, f);
+    return NW_MATH_IMPL_NS::MTX44Mult(pOut, p, f);
 }
 
 NW_MATH_INLINE bool
